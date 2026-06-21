@@ -1,17 +1,20 @@
-# study_tracker
+ 📚 Study Tracker
 
-A new Flutter project.
+A Flutter web application that helps students organize their subjects, lessons, and study materials — all in one place.
 
-## Getting Started
+🌐 Live App: study-trackerwebplatform.netlify.app
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+✨ Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🔐 Login & Register — local account system, no internet required
+📊 Dashboard — overall study progress with visual progress bars
+📁 Subjects — create, edit, and delete your own subjects
+📝 Lessons — organize lessons inside each subject, mark as completed
+📄 PDF Upload — attach PDF files to lessons for easy reference
+🗒️ Notes — write personal notes for each lesson
+🌙 Dark Mode — toggle between light and dark theme
+🔍 Search — quickly find subjects and lessons
+📱 Responsive — works on desktop, tablet, and mobile
+
